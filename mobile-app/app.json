@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "SubscriptionMobile",
+    "slug": "subscription-mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "assetBundlePatterns": ["**/*"]
+  }
+}

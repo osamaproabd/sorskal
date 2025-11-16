@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+subscription.db
+backend/.venv/
+node_modules/
+frontend/web-admin/node_modules/
+frontend/web-admin/dist/
+mobile-app/node_modules/
+mobile-app/.expo/
+mobile-app/dist/
